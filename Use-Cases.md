@@ -43,12 +43,33 @@ Any logged in user can view and update his profile information
 - edit form and click update to update your profile
 
 ## Use Case 8
+Once an admin is logged in he can create a user user by filling the form and clicking "+" icon
+- go to /admin
+- fill form and clik "+"
 
 ## Use Case 9
+Once an admin is logged in he gets list of all users
+- go to /admin
+- and get list of all the users in the system
 
 ## Use Case 10
+Once an admin is logged in he can update a user user by clicking on the pencil icon on a user, filling the form and clicking "check" icon
+- go to /admin
+- click on pencil icon in front of the user you wish to edit
+- once the form is populated with the user's existing information you can click the check icon to update its innformation.
 
 ## Use Case 11
+Once an admin is logged in he can delete a user user by clicking the "x" icon in front of the concerned user.
+- go to /admin
+- click "X" icon in front of the user you wish to edit
+
+## Use Case 12
+Once an admin is logged in he can search a user user by filling the username and clicking the magnifying glass icon
+- go to /admin
+- enter a query string that should match a requested username
+- click search icon to display the relevant matches
+
+
 
 
 
