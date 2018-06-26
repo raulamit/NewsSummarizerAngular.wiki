@@ -44,7 +44,11 @@ Any logged in user can view and update his profile information
 
 ## Use Case 8
 
-## Use Case 8
+## Use Case 9
+
+## Use Case 10
+
+## Use Case 11
 
 
 
