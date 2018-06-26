@@ -69,7 +69,10 @@ Once an admin is logged in he can search a user user by filling the username and
 - enter a query string that should match a requested username
 - click search icon to display the relevant matches
 
-
+## Use Case 13
+If a user is logged in as a reader. He/she can go to the explore section, view a news summary and click on the guardian link to view more about the source of the news
+- Go to /explore
+- click on "Read at Guardian"
 
 
 
